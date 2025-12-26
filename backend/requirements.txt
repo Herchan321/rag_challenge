@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+transformers
+huggingface-hub
+chromadb
+pypdf
+tiktoken
+python-multipart
+groq
+python-dotenv
+tqdm
